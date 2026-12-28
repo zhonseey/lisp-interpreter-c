@@ -1,4 +1,4 @@
-# Title: Term project
+# Title: LISP-like interpreter using Flex/Bison
 Name: Ali Zhansaya
 Date: 20.12.2025
 
